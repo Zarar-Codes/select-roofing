@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/services", "destination": "/services.html" },
+    { "source": "/new-roofs", "destination": "/new-roofs.html" },
+    { "source": "/roof-replacement", "destination": "/roof-replacement.html" },
+    { "source": "/roof-replacement-reroofing", "destination": "/roof-replacement.html" },
+    { "source": "/fascia-capping", "destination": "/fascia-capping.html" },
+    { "source": "/guttering-systems", "destination": "/guttering-systems.html" },
+    { "source": "/downpipes", "destination": "/downpipes.html" },
+    { "source": "/leaf-guard", "destination": "/leaf-guard.html" },
+    { "source": "/wall-cladding", "destination": "/wall-cladding.html" },
+    { "source": "/polycarbonate-roofing", "destination": "/polycarbonate-roofing.html" },
+    { "source": "/insulation", "destination": "/insulation.html" },
+    { "source": "/colours", "destination": "/colours.html" },
+    { "source": "/free-quote", "destination": "/free-quote.html" },
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/404", "destination": "/404.html" }
+  ]
+}

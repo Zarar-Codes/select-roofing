@@ -1,0 +1,9 @@
+{
+  "name": "select-roofing",
+  "version": "1.0.0",
+  "description": "Select Roofing + Guttering Pty Ltd - Premium Roofing Website",
+  "scripts": {
+    "dev": "npx --yes serve . -p 8080 --no-clipboard",
+    "start": "npx --yes serve . -p 8080 --no-clipboard"
+  }
+}
